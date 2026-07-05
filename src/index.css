@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #994121;
+  --color-primary-light: #b95936;
+  --color-primary-dark: #7d2d0d;
+  --color-surface: #ffffff;
+  --color-surface-variant: #fff8f6;
+  --color-surface-dim: #e8d6d1;
+  --color-on-surface: #231916;
+  --color-on-surface-variant: #56423c;
+  --color-outline: #89726b;
+  --color-outline-variant: #dcc1b8;
+  --color-error: #ba1a1a;
+  --color-success: #34a853;
+  --color-warning: #fbbc04;
+  --color-background: #fff8f6;
+  --color-accent: #994121;
+
+  --font-serif: "Source Serif 4", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Spacings */
+  --spacing-container-max: 1120px;
+}
+
+body {
+  background-color: #fff8f6;
+  color: #231916;
+}
+
+.max-w-container-max {
+  max-width: 1120px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid rgba(97, 94, 84, 0.15);
+  box-shadow: none;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0px 4px 20px rgba(26, 24, 22, 0.04);
+  border-color: rgba(97, 94, 84, 0.3);
+}
+
+.card-highlight {
+  background: #ffffff;
+  border: 1.5px solid #994121;
+  box-shadow: 0px 4px 20px rgba(153, 65, 33, 0.04);
+  transition: all 0.2s ease;
+}
+
+.card-highlight:hover {
+  box-shadow: 0px 6px 24px rgba(153, 65, 33, 0.08);
+}
+
+.text-accent {
+  color: #994121;
+}
+
+.btn-primary {
+  background-color: #994121;
+  color: #ffffff;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #7d2d0d;
+}
+
+.btn-ghost {
+  border: 1px solid #b1ada1;
+  color: #231916;
+  background: transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-ghost:hover {
+  background: rgba(97, 94, 84, 0.05);
+  border-color: #615e54;
+}
+
+.terminal-block {
+  background-color: #ffffff;
+  border: 1px solid #dcc1b8;
+  box-shadow: 0px 4px 20px rgba(26, 24, 22, 0.03);
+}
+
+.terminal-header {
+  background-color: #f7e4df;
+  border-bottom: 1px solid #dcc1b8;
+}
+
+.glass-nav {
+  background-color: rgba(255, 248, 246, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
